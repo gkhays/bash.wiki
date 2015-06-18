@@ -68,11 +68,10 @@ Here is a screen-shot that shows directories as light blue, e.g.
 * `105 = light purple background`
 * `106 = turquoise background`
 
-http://linux-sxs.org/housekeeping/lscolors.html
+http://linux-sxs.org/housekeeping/lscolors.html<br>
 http://leocharre.com/articles/setting-ls_colors-colors-of-directory-listings-in-bash-terminal/
 
-
-Additional Links
-http://unix.stackexchange.com/questions/148/colorizing-your-terminal-and-shell-environment
-http://www.tldp.org/HOWTO/Bash-Prompt-HOWTO/x329.html
-http://www.askapache.com/linux/bash-power-prompt.html
+Additional Links<br>
+http://unix.stackexchange.com/questions/148/colorizing-your-terminal-and-shell-environment<br>
+http://www.tldp.org/HOWTO/Bash-Prompt-HOWTO/x329.html<br>
+http://www.askapache.com/linux/bash-power-prompt.html<br>
