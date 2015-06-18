@@ -22,16 +22,16 @@ Here is a screen-shot that shows directories as light blue, e.g.
 
 ![](https://github.com/gkhays/bash/blob/master/images/dircolors_lightblue.png)
 
-`di = directory`
-`fi = file`
-`ln = symbolic link`
-`pi = fifo file`
-`so = socket file`
-`bd = block (buffered) special file`
-`cd = character (unbuffered) special file`
-`or = symbolic link pointing to a non-existent file (orphan)`
-`mi = non-existent file pointed to by a symbolic link (visible when you type ls -l)`
-`ex = file which is executable (ie. has 'x' set in permissions).`
+* `di = directory`
+* `fi = file`
+* `ln = symbolic link`
+* `pi = fifo file`
+* `so = socket file`
+* `bd = block (buffered) special file`
+* `cd = character (unbuffered) special file`
+* `or = symbolic link pointing to a non-existent file (orphan)`
+* `mi = non-existent file pointed to by a symbolic link (visible when you type ls -l)`
+* `ex = file which is executable (ie. has 'x' set in permissions).`
 
 `0   = default colour`
 `1   = bold`
