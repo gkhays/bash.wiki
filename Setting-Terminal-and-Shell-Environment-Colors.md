@@ -14,9 +14,11 @@ However, it might be a little more elegant to override LS_COLORS in your local .
 
 ![](https://github.com/gkhays/bash/blob/master/images/export_dircolors.png)
 
-It seems to be additive, so you could just change a single color, e.g. export LS_COLORS='di=33'
+It seems to be additive, so you could just change a single color, e.g.
+`export LS_COLORS='di=33'`
 
-Here is a screen-shot that shows directories as light blue, e.g. export LS_COLORS='di=94'.
+Here is a screen-shot that shows directories as light blue, e.g.
+`export LS_COLORS='di=94'`
 
 ![](https://github.com/gkhays/bash/blob/master/images/dircolors_lightblue.png)
 
